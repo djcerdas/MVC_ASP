@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Universidad</title>
+    <link rel="stylesheet" href="~/css/css.css" asp-append-version="true" />
+</head>
+<body>
+    <div id="container">
+
+        <div id="header">
+            <div class="headtitle">Zootopia Came back</div>
+        </div>
+
+        <div id="menu">
+            <ul>
+                <li>
+                    <a  asp-area="" asp-controller="Home" asp-action="Index">Home</a>
+                </li>
+                <li>
+                    <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+                </li>
+                <li>
+                    <a  asp-area="" asp-controller="Curso" asp-action="Index">Cursos</a>
+                </li>
+                <li>
+                    <a  asp-area="" asp-controller="Profesor" asp-action="Index">Profesores</a>
+                </li>
+                <li>
+                    <a  asp-area="" asp-controller="Usuario" asp-action="Index">Usuarios</a>
+                </li>
+            </ul>
+        </div>
+        <div id="content">
+            <div id="insidecontent">
+                <!-- Aquí vamos a trabajar -->
+                @RenderBody()
+            </div>
+            <div style="clear: both;"></div>
+
+        </div>
+        <div id="footer">
+            <span>Copyright © 2026 | Todos los derechos reservados  </span>
+        </div>
+</body>
+</html>
